@@ -84,6 +84,9 @@ export function AppLayout({ children }: { children: ReactNode }) {
             <LogOut className="w-5 h-5" />
             Sign Out
           </button>
+          <p className="text-[10px] text-muted-foreground/50 text-center mt-3 px-3">
+            by <span className="text-muted-foreground/70 font-medium">Naser Aldhaheri</span>
+          </p>
         </div>
       </aside>
 
