@@ -1,0 +1,303 @@
+Build a modern AI-powered web application called "MindForge" (temporary name).
+
+Goal:
+
+Create an evidence-based self-improvement coach that helps users improve every aspect of their lives using psychology, behavioral science, neuroscience, exercise science, nutrition, and other research-backed fields.
+
+Design:
+
+- Premium, clean, futuristic UI
+
+- Dark mode by default
+
+- Smooth animations
+
+- Mobile-first and fully responsive
+
+- Glassmorphism cards
+
+- Blue and purple accent colors
+
+- ChatGPT-quality interface
+
+- Fast loading
+
+- Professional typography
+
+- Beautiful icons
+
+Features:
+
+1. AI Chat
+
+- Users can ask anything.
+
+- Examples:
+
+  - How do I stop smoking?
+
+  - How do I get abs?
+
+  - How do I gain muscle without a gym?
+
+  - How do I become more disciplined?
+
+  - How do I improve memory?
+
+  - How do I stop procrastinating?
+
+  - How do I become more confident?
+
+  - How do I sleep better?
+
+  - How do I improve stamina?
+
+- AI asks follow-up questions whenever necessary.
+
+- AI explains WHY recommendations work.
+
+- AI gives step-by-step action plans.
+
+- AI distinguishes between strong evidence and weaker evidence.
+
+- AI never invents facts or fake studies.
+
+- AI admits uncertainty when research is mixed.
+
+2. Categories
+
+- Fitness
+
+- Nutrition
+
+- Weight Loss
+
+- Muscle Building
+
+- Smoking Cessation
+
+- Sleep
+
+- Productivity
+
+- Discipline
+
+- Confidence
+
+- Anxiety Management
+
+- Stress
+
+- Learning
+
+- Memory
+
+- Motivation
+
+- Time Management
+
+- Relationships
+
+- Career
+
+- Habits
+
+3. Daily Dashboard
+
+Show:
+
+- Daily quote
+
+- Habit streak
+
+- Water tracker
+
+- Sleep tracker
+
+- Workout log
+
+- Mood check
+
+- Daily goal
+
+4. Habit Tracker
+
+Users can:
+
+- Create habits
+
+- Mark habits complete
+
+- View streaks
+
+- View completion percentage
+
+- View progress charts
+
+5. Goal Planner
+
+Users can:
+
+- Set long-term goals
+
+- Break goals into milestones
+
+- Break milestones into daily tasks
+
+- Track completion
+
+6. Journal
+
+Users can:
+
+- Write journal entries
+
+- Search previous entries
+
+- AI summarizes patterns
+
+- AI suggests improvements
+
+7. Progress Analytics
+
+Charts for:
+
+- Habit consistency
+
+- Mood
+
+- Sleep
+
+- Exercise
+
+- Productivity
+
+8. User Accounts
+
+- Sign up
+
+- Login
+
+- Secure authentication
+
+- Save all progress
+
+9. Settings
+
+- Dark mode
+
+- Notifications
+
+- AI personality
+
+- Units (metric/imperial)
+
+10. AI Behavior
+
+The AI should act like an expert coach using established evidence from:
+
+- Psychology
+
+- Behavioral science
+
+- Exercise science
+
+- Nutrition
+
+- Neuroscience
+
+- Sleep science
+
+The AI should:
+
+- Explain the science simply.
+
+- Give practical advice.
+
+- Ask follow-up questions.
+
+- Avoid pseudoscience.
+
+- Never exaggerate results.
+
+- Never shame users.
+
+- Encourage sustainable habits.
+
+11. Technical Requirements
+
+Frontend:
+
+- React
+
+- TypeScript
+
+- Tailwind CSS
+
+- Modern component library
+
+- Responsive design
+
+Backend:
+
+- Node.js
+
+- Express
+
+- PostgreSQL (or SQLite for development)
+
+Authentication:
+
+- Secure user login
+
+- Password hashing
+
+- Session management
+
+Database:
+
+Store:
+
+- Users
+
+- Habits
+
+- Goals
+
+- Journal entries
+
+- Progress
+
+- Chat history
+
+12. Extra Features
+
+- Search chat history
+
+- Export journal as PDF
+
+- Export progress reports
+
+- Keyboard shortcuts
+
+- Beautiful loading animations
+
+- Error handling
+
+- Accessibility support
+
+13. Performance
+
+- Fast
+
+- Optimized
+
+- Clean architecture
+
+- Modular code
+
+- Well-commented
+
+- Easy to extend
+
+Create a polished MVP first with the chat, habit tracker, dashboard, authentication, and journal, then structure the project so additional features can be added later.
